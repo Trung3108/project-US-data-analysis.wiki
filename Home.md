@@ -1,5 +1,5 @@
-## 📌 For those who might read this, I'm Trung, soon graduated student from Vietnam, here is my first personal project about **US Regional Sales** from Kaggle the link is down below.
-
+## 📌 For those who might read this
+**I'm Trung, soon graduated student from Vietnam, here is my first personal project about US Regional Sales**
 * Main goal for this project is to showcase my ability and take the first step in to real-life task, down below is the roadmap of how i have done this project from the statement to generate insight. 
 
 ---
